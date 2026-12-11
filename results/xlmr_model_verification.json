@@ -1,0 +1,13 @@
+{
+  "model_loaded": true,
+  "gpu_available": true,
+  "device": "cuda",
+  "number_of_labels": 3,
+  "label_mapping": {
+    "0": "negative",
+    "1": "neutral",
+    "2": "positive"
+  },
+  "test_review": "The product quality is excellent and delivery was fast.",
+  "predicted_label": "positive"
+}

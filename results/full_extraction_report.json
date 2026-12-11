@@ -1,0 +1,12 @@
+{
+  "dataset_rows": 20469,
+  "dataset_unique_ids": 20469,
+  "english_text_rows": 20469,
+  "original_english_rows": 14754,
+  "translated_rows": 5715,
+  "extraction_rows": 20469,
+  "extraction_unique_ids": 20469,
+  "rows_with_aspects": 11491,
+  "rows_with_entities": 1809,
+  "missing_extraction_rows": 0
+}

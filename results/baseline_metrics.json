@@ -1,0 +1,109 @@
+{
+  "majority_class_accuracy_test": 0.597,
+  "raw": {
+    "accuracy": 0.8505,
+    "macro_precision": 0.7881,
+    "macro_recall": 0.8093,
+    "macro_f1": 0.7976,
+    "per_class": {
+      "negative": {
+        "precision": 0.8085,
+        "recall": 0.8346,
+        "f1": 0.8213
+      },
+      "neutral": {
+        "precision": 0.6183,
+        "recall": 0.699,
+        "f1": 0.6562
+      },
+      "positive": {
+        "precision": 0.9374,
+        "recall": 0.8944,
+        "f1": 0.9154
+      }
+    },
+    "best_C": 1,
+    "val_macro_f1_by_C": {
+      "0.3": 0.8014,
+      "1": 0.8104,
+      "3": 0.8074,
+      "10": 0.8002,
+      "30": 0.795
+    },
+    "by_language": {
+      "english": {
+        "n": 1453,
+        "accuracy": 0.8768,
+        "macro_f1": 0.8274
+      },
+      "mixed_or_unclear": {
+        "n": 94,
+        "accuracy": 0.8723,
+        "macro_f1": 0.8219
+      },
+      "roman_urdu": {
+        "n": 489,
+        "accuracy": 0.771,
+        "macro_f1": 0.7017
+      },
+      "urdu_script": {
+        "n": 11,
+        "accuracy": 0.7273,
+        "macro_f1": 0.7009
+      }
+    }
+  },
+  "norm": {
+    "accuracy": 0.851,
+    "macro_precision": 0.7865,
+    "macro_recall": 0.8081,
+    "macro_f1": 0.7962,
+    "per_class": {
+      "negative": {
+        "precision": 0.8087,
+        "recall": 0.8441,
+        "f1": 0.826
+      },
+      "neutral": {
+        "precision": 0.6101,
+        "recall": 0.6856,
+        "f1": 0.6457
+      },
+      "positive": {
+        "precision": 0.9406,
+        "recall": 0.8944,
+        "f1": 0.9169
+      }
+    },
+    "best_C": 1,
+    "val_macro_f1_by_C": {
+      "0.3": 0.7991,
+      "1": 0.8103,
+      "3": 0.8027,
+      "10": 0.7998,
+      "30": 0.7965
+    },
+    "by_language": {
+      "english": {
+        "n": 1453,
+        "accuracy": 0.8782,
+        "macro_f1": 0.829
+      },
+      "mixed_or_unclear": {
+        "n": 94,
+        "accuracy": 0.8936,
+        "macro_f1": 0.8569
+      },
+      "roman_urdu": {
+        "n": 489,
+        "accuracy": 0.7648,
+        "macro_f1": 0.6803
+      },
+      "urdu_script": {
+        "n": 11,
+        "accuracy": 0.7273,
+        "macro_f1": 0.7009
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "base_model": "Helsinki-NLP/opus-mt-mul-en",
+  "normalized_source": true,
+  "n_train": 18700,
+  "n_test": 2338,
+  "before_finetuning": {
+    "bleu": 2.26,
+    "chrf": 18.69
+  },
+  "after_finetuning": {
+    "bleu": 19.07,
+    "chrf": 43.39
+  },
+  "epochs": 4,
+  "learning_rate": 5e-05,
+  "seed": 42
+}

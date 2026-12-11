@@ -1,0 +1,40 @@
+{
+  "aspect": {
+    "rows_checked": 100,
+    "category_only": {
+      "precision": 0.9121,
+      "recall": 0.6748,
+      "f1": 0.7757,
+      "tp": 83,
+      "fp": 8,
+      "fn": 40
+    },
+    "category_and_sentiment": {
+      "precision": 0.7263,
+      "recall": 0.561,
+      "f1": 0.633,
+      "tp": 69,
+      "fp": 26,
+      "fn": 54
+    }
+  },
+  "ner": {
+    "rows_checked": 200,
+    "text_and_kind": {
+      "precision": 0.0556,
+      "recall": 0.0312,
+      "f1": 0.04,
+      "tp": 1,
+      "fp": 17,
+      "fn": 31
+    },
+    "text_only": {
+      "precision": 0.1176,
+      "recall": 0.0625,
+      "f1": 0.0816,
+      "tp": 2,
+      "fp": 15,
+      "fn": 30
+    }
+  }
+}

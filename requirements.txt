@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+spacy
+vaderSentiment
+streamlit
+sacrebleu
+# only needed for the notebooks and for the optional transformer models in the demo
+torch
+transformers
+datasets
+accelerate
+sentencepiece
+huggingface_hub

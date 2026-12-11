@@ -1,0 +1,107 @@
+{
+  "raw": {
+    "accuracy": 0.8622,
+    "macro_precision": 0.8094,
+    "macro_recall": 0.8138,
+    "macro_f1": 0.8093,
+    "per_class": {
+      "negative": {
+        "precision": 0.8891,
+        "recall": 0.7928,
+        "f1": 0.8382
+      },
+      "neutral": {
+        "precision": 0.6171,
+        "recall": 0.7224,
+        "f1": 0.6656
+      },
+      "positive": {
+        "precision": 0.9218,
+        "recall": 0.9264,
+        "f1": 0.9241
+      }
+    },
+    "by_language": {
+      "english": {
+        "n": 1453,
+        "accuracy": 0.8954,
+        "macro_f1": 0.8516
+      },
+      "mixed_or_unclear": {
+        "n": 94,
+        "accuracy": 0.8511,
+        "macro_f1": 0.7906
+      },
+      "roman_urdu": {
+        "n": 489,
+        "accuracy": 0.7689,
+        "macro_f1": 0.6799
+      },
+      "urdu_script": {
+        "n": 11,
+        "accuracy": 0.7273,
+        "macro_f1": 0.7146
+      }
+    },
+    "best_val_macro_f1": 0.8296
+  },
+  "norm": {
+    "accuracy": 0.8505,
+    "macro_precision": 0.8004,
+    "macro_recall": 0.8009,
+    "macro_f1": 0.7962,
+    "per_class": {
+      "negative": {
+        "precision": 0.912,
+        "recall": 0.7681,
+        "f1": 0.8338
+      },
+      "neutral": {
+        "precision": 0.5799,
+        "recall": 0.7157,
+        "f1": 0.6407
+      },
+      "positive": {
+        "precision": 0.9093,
+        "recall": 0.919,
+        "f1": 0.9141
+      }
+    },
+    "by_language": {
+      "english": {
+        "n": 1453,
+        "accuracy": 0.8892,
+        "macro_f1": 0.8455
+      },
+      "mixed_or_unclear": {
+        "n": 94,
+        "accuracy": 0.8511,
+        "macro_f1": 0.7942
+      },
+      "roman_urdu": {
+        "n": 489,
+        "accuracy": 0.7382,
+        "macro_f1": 0.6379
+      },
+      "urdu_script": {
+        "n": 11,
+        "accuracy": 0.7273,
+        "macro_f1": 0.7146
+      }
+    },
+    "best_val_macro_f1": 0.8205
+  },
+  "setup": {
+    "model": "xlm-roberta-base",
+    "max_len": 128,
+    "epochs": 4,
+    "learning_rate": 2e-05,
+    "batch_size": 32,
+    "seed": 42,
+    "class_weights": {
+      "negative": 1.296,
+      "neutral": 2.285,
+      "positive": 0.559
+    }
+  }
+}

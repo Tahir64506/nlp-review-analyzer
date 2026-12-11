@@ -1,0 +1,33 @@
+{
+  "daraz_rows": 20469,
+  "daraz_split": {
+    "train": 16375,
+    "val": 2047,
+    "test": 2047
+  },
+  "daraz_sentiment_share": {
+    "positive": 0.5969,
+    "negative": 0.2573,
+    "neutral": 0.1459
+  },
+  "daraz_language": {
+    "english": 14754,
+    "roman_urdu": 4814,
+    "mixed_or_unclear": 840,
+    "urdu_script": 61
+  },
+  "pairs_raw": 28090,
+  "pairs_with_broken_characters_cleaned": 540,
+  "pairs_dropped_empty_after_cleaning": 0,
+  "pairs_dropped_repeated_source_text": 4698,
+  "pairs_kept": 23392,
+  "pairs_dropped_in_daraz": 16,
+  "pairs_split": {
+    "train": 18700,
+    "val": 2338,
+    "test": 2338
+  },
+  "variant_rows": 5219,
+  "variant_rows_without_common": 1,
+  "spelling_map_entries": 10868
+}
