@@ -58,4 +58,4 @@ To use a local copy of the weights instead, set `XLMR_MODEL_DIR` and `MARIAN_MOD
 
 See `DATASET_CARD.md` for how `data/processed/daraz_reviews.csv` was built. The two Daraz review datasets on Kaggle do not state a license, so check their terms before reusing the data. The translation pairs and the spelling map come from RUWV-NSR (Ahmed, 2024, Mendeley Data, DOI 10.17632/v5jfhsvtmd.5, CC BY 4.0).
 
-Project by Tahir Ali, Abdul Rauf Farooqi and Syed Abeer for NLP Lab OEL (AIN472-L), Iqra University.
+Project by Tahir Ali for NLP Lab OEL (AIN472-L), Iqra University.
