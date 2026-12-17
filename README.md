@@ -3,6 +3,7 @@
 [![Full project in Colab](https://img.shields.io/badge/Colab-Full%20project-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/Tahir64506/nlp-review-analyzer/blob/main/notebooks/full_project_colab.ipynb)
 [![Gradio demo](https://img.shields.io/badge/Gradio-Launch%20demo-F97316?logo=gradio&logoColor=white)](https://colab.research.google.com/github/Tahir64506/nlp-review-analyzer/blob/main/notebooks/00_run_app_colab.ipynb)
 [![Models on Hugging Face](https://img.shields.io/badge/Hugging%20Face-Models-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/collections/Tahir64506/multilingual-review-analyzer)
+[![Streamlit: run instructions](https://img.shields.io/badge/Streamlit-Run%20instructions-FF4B4B?logo=streamlit&logoColor=white)](#run-with-streamlit)
 
 Sentiment, aspects and entities for Pakistani e-commerce reviews in English and Roman Urdu.
 
