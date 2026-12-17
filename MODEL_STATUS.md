@@ -22,6 +22,6 @@
 - NER evaluation: 200 manually checked reviews; exact text-and-kind F1 0.0400. This is a weak result and is reported transparently.
 
 ## App
-- The Streamlit source loads models from configurable paths and uses CUDA when available.
-- Verified (11-Dec-2026): both pages run without errors on CPU. Without model weights the single-review page uses TF-IDF + Logistic Regression and skips translation. With `models/marian_ru_en/` and `models/xlmr_sentiment/` filled in, it uses Marian and XLM-RoBERTa.
+- The app source loads models from configurable paths and uses CUDA when available.
+- The Gradio app was checked on CPU with the TF-IDF fallback; a run with the Hugging Face models in Colab is still to be done.
 - The saved XLM-R weights are the run trained on normalized text, so the app feeds normalized text to it and the product summary uses the `pred_norm` column. This is the weaker of the two XLM-R runs (macro-F1 0.7962 vs 0.8093 raw).
