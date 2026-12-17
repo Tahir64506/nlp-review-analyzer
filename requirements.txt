@@ -6,6 +6,7 @@ matplotlib
 spacy
 vaderSentiment
 streamlit
+gradio
 sacrebleu
 # only needed for the notebooks and for the optional transformer models in the demo
 torch
