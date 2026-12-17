@@ -33,7 +33,7 @@ flowchart LR
 | ![TF-IDF raw](results/fig_cm_baseline_raw.png) | ![TF-IDF normalized](results/fig_cm_baseline_norm.png) |
 
 ## App screenshots
-These show the earlier Streamlit version; the current app uses Gradio.
+These show the Streamlit version (`app/streamlit_app.py`). The Gradio app has the same two views.
 
 ![Single review](reports/screenshots/single_review_page.png)
 ![Product summary](reports/screenshots/product_summary_page.png)
@@ -45,16 +45,20 @@ Run locally: `pip install -r requirements.txt`, `python -m spacy download en_cor
 
 The full project notebook shows the code and outputs step by step. Set `RUN_TRAINING = True` to retrain the transformer models.
 
+## Run with Streamlit
+`streamlit run app/streamlit_app.py` (after installing the requirements and the spaCy model).
+
 ## Folders
 | Path | Contents |
 |---|---|
 | `app/app.py` | Gradio app: single review and product summary |
+| `app/streamlit_app.py` | the same demo in Streamlit |
 | `src/` | data preparation, normalization, baseline, aspects, entities, summary |
 | `notebooks/` | full project, app only (00), Marian training (01), XLM-R training (02), full extraction (04) |
 | `data/processed/` | prepared reviews and translation pairs |
 | `models/` | TF-IDF models and Marian tokenizer files |
 | `results/` | predictions, metrics, hand-checked sheets |
-| `reports/` | project report; its screenshots and text describe the earlier Streamlit demo |
+| `reports/` | project report; its screenshots and text describe the Streamlit demo |
 
 ## Models
 Downloaded on first run: [XLM-RoBERTa sentiment](https://huggingface.co/Tahir64506/xlmr-sentiment) and [Marian Roman Urdu to English](https://huggingface.co/Tahir64506/marian-ru-en). Without them the app uses TF-IDF and skips translation. The XLM-R model is the one trained on normalized text.
